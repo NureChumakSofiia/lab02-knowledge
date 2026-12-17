@@ -1,0 +1,216 @@
+{
+  "k": 4,
+  "hit_at_k": 1.0,
+  "mrr": 1.0,
+  "out_of_scope_accepted": 0,
+  "max_distance": 0.45,
+  "calibration": {
+    "max_correct_distance": 0.2740689516067505,
+    "min_out_of_scope_distance": 0.4786314368247986,
+    "suggested_threshold": 0.37635019421577454
+  },
+  "rows": [
+    {
+      "query": "Як передати заголовок від батьківського компонента до дочірнього?",
+      "expected": [
+        "Компоненти/Props.md"
+      ],
+      "top": [
+        "Компоненти/Props.md",
+        "Компоненти/Props.md",
+        "Продуктивність/React.memo.md",
+        "Компоненти/Props.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.24021941423416138,
+      "best_expected_distance": 0.24021941423416138,
+      "accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "query": "Як показати кнопку входу або виходу залежно від стану авторизації?",
+      "expected": [
+        "Компоненти/Умовний рендеринг.md"
+      ],
+      "top": [
+        "Компоненти/Умовний рендеринг.md",
+        "Стан і хуки/useState.md",
+        "Компоненти/Умовний рендеринг.md",
+        "Компоненти/Умовний рендеринг.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.17618143558502197,
+      "best_expected_distance": 0.17618143558502197,
+      "accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "query": "Як зберігати кількість натискань на кнопку і оновлювати її на екрані?",
+      "expected": [
+        "Стан і хуки/useState.md"
+      ],
+      "top": [
+        "Стан і хуки/useState.md",
+        "Компоненти/Функціональні компоненти.md",
+        "Доступність/Семантичний HTML.md",
+        "Доступність/Клавіатурна навігація.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.2712993025779724,
+      "best_expected_distance": 0.2712993025779724,
+      "accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "query": "Як створити таймер у компоненті, а потім зупинити його при видаленні компонента?",
+      "expected": [
+        "Стан і хуки/useEffect.md"
+      ],
+      "top": [
+        "Стан і хуки/useEffect.md",
+        "Стан і хуки/useEffect.md",
+        "Компоненти/Функціональні компоненти.md",
+        "Продуктивність/Lazy loading.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.2740689516067505,
+      "best_expected_distance": 0.2740689516067505,
+      "accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "query": "Як програмно встановити фокус на поле введення без зміни стану?",
+      "expected": [
+        "Стан і хуки/useRef.md"
+      ],
+      "top": [
+        "Стан і хуки/useRef.md",
+        "Доступність/Клавіатурна навігація.md",
+        "Доступність/Клавіатурна навігація.md",
+        "Стан і хуки/useRef.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.23723256587982178,
+      "best_expected_distance": 0.23723256587982178,
+      "accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "query": "Коли useMemo справді прискорює рендер, а коли шкодить?",
+      "expected": [
+        "Продуктивність/useMemo.md"
+      ],
+      "top": [
+        "Продуктивність/useMemo.md",
+        "Продуктивність/useMemo.md",
+        "Продуктивність/React.memo.md",
+        "Продуктивність/useCallback.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.17896533012390137,
+      "best_expected_distance": 0.17896533012390137,
+      "accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "query": "Як зберегти посилання на функцію, що передається мемоізованому дочірньому компоненту?",
+      "expected": [
+        "Продуктивність/useCallback.md",
+        "Продуктивність/React.memo.md"
+      ],
+      "top": [
+        "Продуктивність/useCallback.md",
+        "Продуктивність/useCallback.md",
+        "Продуктивність/React.memo.md",
+        "Продуктивність/useCallback.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.2128337025642395,
+      "best_expected_distance": 0.2128337025642395,
+      "accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "query": "Як завантажувати код компонента лише тоді, коли користувач відкриє відповідну сторінку?",
+      "expected": [
+        "Продуктивність/Lazy loading.md"
+      ],
+      "top": [
+        "Продуктивність/Lazy loading.md",
+        "Продуктивність/Lazy loading.md",
+        "Продуктивність/Lazy loading.md",
+        "Компоненти/Функціональні компоненти.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.23124933242797852,
+      "best_expected_distance": 0.23124933242797852,
+      "accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "query": "Чому для інтерактивних дій краще використовувати звичайний HTML button, а не div?",
+      "expected": [
+        "Доступність/Семантичний HTML.md",
+        "Доступність/Клавіатурна навігація.md"
+      ],
+      "top": [
+        "Доступність/Семантичний HTML.md",
+        "Доступність/Семантичний HTML.md",
+        "Доступність/Клавіатурна навігація.md",
+        "Доступність/Клавіатурна навігація.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.24530571699142456,
+      "best_expected_distance": 0.24530571699142456,
+      "accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "query": "Як повідомити допоміжним технологіям про призначення і стан нестандартного елемента?",
+      "expected": [
+        "Доступність/ARIA.md"
+      ],
+      "top": [
+        "Доступність/ARIA.md",
+        "Доступність/ARIA.md",
+        "Доступність/ARIA.md",
+        "Доступність/Семантичний HTML.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.2625640630722046,
+      "best_expected_distance": 0.2625640630722046,
+      "accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "query": "Яка столиця Австралії?",
+      "expected": [],
+      "top": [
+        "Компоненти/Функціональні компоненти.md",
+        "Доступність/ARIA.md",
+        "Компоненти/Функціональні компоненти.md",
+        "Доступність/ARIA.md"
+      ],
+      "rank": null,
+      "best_distance": 0.4871329069137573,
+      "best_expected_distance": null,
+      "accepted": false,
+      "expected_accepted": false
+    },
+    {
+      "query": "Як приготувати грибний суп?",
+      "expected": [],
+      "top": [
+        "Компоненти/Props.md",
+        "Компоненти/Props.md",
+        "Компоненти/Умовний рендеринг.md",
+        "Компоненти/Функціональні компоненти.md"
+      ],
+      "rank": null,
+      "best_distance": 0.4786314368247986,
+      "best_expected_distance": null,
+      "accepted": false,
+      "expected_accepted": false
+    }
+  ]
+}
